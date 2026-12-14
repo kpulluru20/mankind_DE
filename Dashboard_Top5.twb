@@ -1,0 +1,1631 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0912.1023                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='3a52fc2ae4faf5757894cb9e6c4ded95399a7d909e1d99cf417505a4a56cdcc5' _.fcp.WorkbookFingerprinting.true...creator-author-id='3a52fc2ae4faf5757894cb9e6c4ded95399a7d909e1d99cf417505a4a56cdcc5' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='1c3359adf3f1ad853019bcb7be4c2845590d744d29cf1a25496b6d9093c6b288' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='b2d73a4db7d68d960ea79efed83acc779d4f83577a3568f48389139b59ad5961' original-version='18.1' source-build='2026.2.3 (20262.26.0912.1023)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelRelationshipPerfOptions />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='mankind_matrix_db_prod' inline='true' name='federated.0y0n4210ty1upk14sihqr1v1uid7' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='mankind-matrix-mankind-matrix.i.aivencloud.com' name='mysql.09g3sdj0wssax31fr99qn0d09q29'>
+            <connection class='mysql' dbname='mankind_matrix_DE' odbc-native-protocol='' one-time-sql='' port='26996' server='mankind-matrix-mankind-matrix.i.aivencloud.com' source-charset='' username='avnadmin' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='dim_customer' table='[dim_customer]' type='table' />
+          <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='dim_geography' table='[dim_geography]' type='table' />
+          <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='v_regional_sales_performance' table='[v_regional_sales_performance]' type='table' />
+          <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='sales_data' table='[sales_data]' type='table' />
+          <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='v_customer_segment_analysis' table='[v_customer_segment_analysis]' type='table' />
+        </relation>
+        <cols>
+          <map key='[avg_order_value]' value='[v_regional_sales_performance].[avg_order_value]' />
+          <map key='[category]' value='[sales_data].[category]' />
+          <map key='[city]' value='[dim_geography].[city]' />
+          <map key='[country]' value='[dim_geography].[country]' />
+          <map key='[created_at (dim_geography)]' value='[dim_geography].[created_at]' />
+          <map key='[created_at]' value='[dim_customer].[created_at]' />
+          <map key='[customer_id (sales_data)]' value='[sales_data].[customer_id]' />
+          <map key='[customer_id]' value='[dim_customer].[customer_id]' />
+          <map key='[customer_key]' value='[dim_customer].[customer_key]' />
+          <map key='[customer_name]' value='[dim_customer].[customer_name]' />
+          <map key='[customer_segment (v_customer_segment_analysis)]' value='[v_customer_segment_analysis].[customer_segment]' />
+          <map key='[customer_segment]' value='[dim_customer].[customer_segment]' />
+          <map key='[customer_type]' value='[dim_customer].[customer_type]' />
+          <map key='[effective_date]' value='[dim_customer].[effective_date]' />
+          <map key='[expiration_date]' value='[dim_customer].[expiration_date]' />
+          <map key='[geography_key]' value='[dim_geography].[geography_key]' />
+          <map key='[is_current]' value='[dim_customer].[is_current]' />
+          <map key='[month (v_regional_sales_performance)]' value='[v_regional_sales_performance].[month]' />
+          <map key='[month]' value='[v_customer_segment_analysis].[month]' />
+          <map key='[num_customers (v_customer_segment_analysis)]' value='[v_customer_segment_analysis].[num_customers]' />
+          <map key='[num_customers]' value='[v_regional_sales_performance].[num_customers]' />
+          <map key='[num_orders (v_regional_sales_performance)]' value='[v_regional_sales_performance].[num_orders]' />
+          <map key='[num_orders]' value='[v_customer_segment_analysis].[num_orders]' />
+          <map key='[num_products]' value='[v_regional_sales_performance].[num_products]' />
+          <map key='[product]' value='[sales_data].[product]' />
+          <map key='[quantity]' value='[sales_data].[quantity]' />
+          <map key='[region (sales_data)]' value='[sales_data].[region]' />
+          <map key='[region (v_regional_sales_performance)]' value='[v_regional_sales_performance].[region]' />
+          <map key='[region]' value='[dim_geography].[region]' />
+          <map key='[revenue (v_regional_sales_performance)]' value='[v_regional_sales_performance].[revenue]' />
+          <map key='[revenue]' value='[v_customer_segment_analysis].[revenue]' />
+          <map key='[revenue_per_customer]' value='[v_customer_segment_analysis].[revenue_per_customer]' />
+          <map key='[sale_date]' value='[sales_data].[sale_date]' />
+          <map key='[sale_id]' value='[sales_data].[sale_id]' />
+          <map key='[state_province]' value='[dim_geography].[state_province]' />
+          <map key='[total_amount]' value='[sales_data].[total_amount]' />
+          <map key='[unit_price]' value='[sales_data].[unit_price]' />
+          <map key='[units_sold (v_regional_sales_performance)]' value='[v_regional_sales_performance].[units_sold]' />
+          <map key='[units_sold]' value='[v_customer_segment_analysis].[units_sold]' />
+          <map key='[updated_at]' value='[dim_customer].[updated_at]' />
+          <map key='[year (v_regional_sales_performance)]' value='[v_regional_sales_performance].[year]' />
+          <map key='[year]' value='[v_customer_segment_analysis].[year]' />
+          <map key='[ym (v_regional_sales_performance)]' value='[v_regional_sales_performance].[ym]' />
+          <map key='[ym]' value='[v_customer_segment_analysis].[ym]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>customer_key</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[customer_key]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>customer_key</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[customer_id]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>customer_id</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[customer_name]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>customer_name</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[customer_segment]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>customer_segment</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>50</width>
+            <contains-null>true</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[customer_type]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>customer_type</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>50</width>
+            <contains-null>true</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>effective_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[effective_date]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>effective_date</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_DATE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_DATE&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>expiration_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[expiration_date]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>expiration_date</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_DATE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_DATE&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_current</remote-name>
+            <remote-type>16</remote-type>
+            <local-name>[is_current]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>is_current</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>3</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TINYINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_STINYINT&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>created_at</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[created_at]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>created_at</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_TIMESTAMP&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_TIMESTAMP&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>updated_at</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[updated_at]</local-name>
+            <parent-name>[dim_customer]</parent-name>
+            <remote-alias>updated_at</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_TIMESTAMP&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_TIMESTAMP&quot;</attribute>
+            </attributes>
+            <object-id>[dim_customer_33603F38C3344FBA96F024C5C4613887]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>geography_key</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[geography_key]</local-name>
+            <parent-name>[dim_geography]</parent-name>
+            <remote-alias>geography_key</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[dim_geography_DC395C05B26D449EAB2A409C4275B695]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[dim_geography]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>100</width>
+            <contains-null>false</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[dim_geography_DC395C05B26D449EAB2A409C4275B695]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[country]</local-name>
+            <parent-name>[dim_geography]</parent-name>
+            <remote-alias>country</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>100</width>
+            <contains-null>true</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[dim_geography_DC395C05B26D449EAB2A409C4275B695]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state_province</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[state_province]</local-name>
+            <parent-name>[dim_geography]</parent-name>
+            <remote-alias>state_province</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>100</width>
+            <contains-null>true</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[dim_geography_DC395C05B26D449EAB2A409C4275B695]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>city</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[city]</local-name>
+            <parent-name>[dim_geography]</parent-name>
+            <remote-alias>city</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>100</width>
+            <contains-null>true</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[dim_geography_DC395C05B26D449EAB2A409C4275B695]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>created_at</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[created_at (dim_geography)]</local-name>
+            <parent-name>[dim_geography]</parent-name>
+            <remote-alias>created_at</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_TIMESTAMP&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_TIMESTAMP&quot;</attribute>
+            </attributes>
+            <object-id>[dim_geography_DC395C05B26D449EAB2A409C4275B695]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[year (v_regional_sales_performance)]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[month (v_regional_sales_performance)]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>10</width>
+            <contains-null>false</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ym</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[ym (v_regional_sales_performance)]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>ym</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[region (v_regional_sales_performance)]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>100</width>
+            <contains-null>false</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>num_customers</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[num_customers]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>num_customers</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>num_products</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[num_products]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>num_products</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>units_sold</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[units_sold (v_regional_sales_performance)]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>units_sold</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>32</precision>
+            <scale>0</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revenue</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[revenue (v_regional_sales_performance)]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>revenue</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>36</precision>
+            <scale>2</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>num_orders</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[num_orders (v_regional_sales_performance)]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>num_orders</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>32</precision>
+            <scale>0</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_order_value</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[avg_order_value]</local-name>
+            <parent-name>[v_regional_sales_performance]</parent-name>
+            <remote-alias>avg_order_value</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>37</precision>
+            <scale>2</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sale_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[sale_id]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>sale_id</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sale_date</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[sale_date]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>sale_date</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[region (sales_data)]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[product]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>product</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[category]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>category</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>262140</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WLONGVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>quantity</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[quantity]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>quantity</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unit_price</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[unit_price]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>unit_price</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_amount]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>total_amount</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[customer_id (sales_data)]</local-name>
+            <parent-name>[sales_data]</parent-name>
+            <remote-alias>customer_id</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[sales_data_9C2FA0DEA982439EA0C230F2424082F1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>10</width>
+            <contains-null>false</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ym</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[ym]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>ym</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SLONG&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[customer_segment (v_customer_segment_analysis)]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>customer_segment</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>50</width>
+            <contains-null>true</contains-null>
+            <collation charset='296' flag='3' name='LROOT_S1' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_WVARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_WCHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>num_customers</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[num_customers (v_customer_segment_analysis)]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>num_customers</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>false</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>units_sold</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[units_sold]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>units_sold</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>32</precision>
+            <scale>0</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revenue</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[revenue]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>revenue</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>36</precision>
+            <scale>2</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>num_orders</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[num_orders]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>num_orders</remote-alias>
+            <ordinal>47</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>32</precision>
+            <scale>0</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revenue_per_customer</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[revenue_per_customer]</local-name>
+            <parent-name>[v_customer_segment_analysis]</parent-name>
+            <remote-alias>revenue_per_customer</remote-alias>
+            <ordinal>48</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>37</precision>
+            <scale>2</scale>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DECIMAL&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_NUMERIC&quot;</attribute>
+            </attributes>
+            <object-id>[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='dim_customer' datatype='table' name='[__tableau_internal_object_id__].[dim_customer_33603F38C3344FBA96F024C5C4613887]' role='measure' type='quantitative' />
+      <column caption='dim_geography' datatype='table' name='[__tableau_internal_object_id__].[dim_geography_DC395C05B26D449EAB2A409C4275B695]' role='measure' type='quantitative' />
+      <column caption='sales_data' datatype='table' name='[__tableau_internal_object_id__].[sales_data_9C2FA0DEA982439EA0C230F2424082F1]' role='measure' type='quantitative' />
+      <column caption='v_customer_segment_analysis' datatype='table' name='[__tableau_internal_object_id__].[v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7]' role='measure' type='quantitative' />
+      <column caption='v_regional_sales_performance' datatype='table' name='[__tableau_internal_object_id__].[v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623]' role='measure' type='quantitative' />
+      <column caption='Avg Order Value' datatype='real' name='[avg_order_value]' role='measure' type='quantitative' />
+      <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+      <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Created At (Dim Geography)' datatype='datetime' name='[created_at (dim_geography)]' role='dimension' type='ordinal' />
+      <column caption='Created At' datatype='datetime' name='[created_at]' role='dimension' type='ordinal' />
+      <column caption='Customer Id (Sales Data)' datatype='integer' name='[customer_id (sales_data)]' role='dimension' type='ordinal' />
+      <column caption='Customer Id' datatype='integer' name='[customer_id]' role='dimension' type='ordinal' />
+      <column caption='Customer Key' datatype='integer' name='[customer_key]' role='dimension' type='ordinal' />
+      <column caption='Customer Name' datatype='string' name='[customer_name]' role='dimension' type='nominal' />
+      <column caption='Customer Segment (V Customer Segment Analysis)' datatype='string' name='[customer_segment (v_customer_segment_analysis)]' role='dimension' type='nominal' />
+      <column caption='Customer Segment' datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+      <column caption='Customer Type' datatype='string' name='[customer_type]' role='dimension' type='nominal' />
+      <column caption='Effective Date' datatype='date' name='[effective_date]' role='dimension' type='ordinal' />
+      <column caption='Expiration Date' datatype='date' name='[expiration_date]' role='dimension' type='ordinal' />
+      <column caption='Geography Key' datatype='integer' name='[geography_key]' role='dimension' type='ordinal' />
+      <column caption='Is Current' datatype='integer' name='[is_current]' role='measure' type='quantitative' />
+      <column caption='Month (V Regional Sales Performance)' datatype='string' name='[month (v_regional_sales_performance)]' role='dimension' type='nominal' />
+      <column caption='Month' datatype='string' name='[month]' role='dimension' type='nominal' />
+      <column caption='Num Customers (V Customer Segment Analysis)' datatype='integer' name='[num_customers (v_customer_segment_analysis)]' role='measure' type='quantitative' />
+      <column caption='Num Customers' datatype='integer' name='[num_customers]' role='measure' type='quantitative' />
+      <column caption='Num Orders (V Regional Sales Performance)' datatype='real' name='[num_orders (v_regional_sales_performance)]' role='measure' type='quantitative' />
+      <column caption='Num Orders' datatype='real' name='[num_orders]' role='measure' type='quantitative' />
+      <column caption='Num Products' datatype='integer' name='[num_products]' role='measure' type='quantitative' />
+      <column caption='Product' datatype='string' name='[product]' role='dimension' type='nominal' />
+      <column caption='Quantity' datatype='integer' name='[quantity]' role='measure' type='quantitative' />
+      <column caption='Region (Sales Data)' datatype='string' name='[region (sales_data)]' role='dimension' type='nominal' />
+      <column caption='Region (V Regional Sales Performance)' datatype='string' name='[region (v_regional_sales_performance)]' role='dimension' type='nominal' />
+      <column caption='Region' datatype='string' name='[region]' role='dimension' type='nominal' />
+      <column caption='Revenue (V Regional Sales Performance)' datatype='real' name='[revenue (v_regional_sales_performance)]' role='measure' type='quantitative' />
+      <column caption='Revenue' datatype='real' name='[revenue]' role='measure' type='quantitative' />
+      <column caption='Revenue Per Customer' datatype='real' name='[revenue_per_customer]' role='measure' type='quantitative' />
+      <column caption='Sale Date' datatype='string' name='[sale_date]' role='dimension' type='nominal' />
+      <column caption='Sale Id' datatype='integer' name='[sale_id]' role='dimension' type='ordinal' />
+      <column caption='State Province' datatype='string' name='[state_province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Total Amount' datatype='real' name='[total_amount]' role='measure' type='quantitative' />
+      <column caption='Unit Price' datatype='real' name='[unit_price]' role='measure' type='quantitative' />
+      <column caption='Units Sold (V Regional Sales Performance)' datatype='real' name='[units_sold (v_regional_sales_performance)]' role='measure' type='quantitative' />
+      <column caption='Units Sold' datatype='real' name='[units_sold]' role='measure' type='quantitative' />
+      <column caption='Updated At' datatype='datetime' name='[updated_at]' role='dimension' type='ordinal' />
+      <column caption='Year (V Regional Sales Performance)' datatype='integer' name='[year (v_regional_sales_performance)]' role='dimension' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column caption='Ym (V Regional Sales Performance)' datatype='integer' name='[ym (v_regional_sales_performance)]' role='measure' type='quantitative' />
+      <column caption='Ym' datatype='integer' name='[ym]' role='measure' type='quantitative' />
+      <drill-paths>
+        <drill-path name='country, state, city' />
+      </drill-paths>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='dim_customer' id='dim_customer_33603F38C3344FBA96F024C5C4613887'>
+            <properties context=''>
+              <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='dim_customer' table='[dim_customer]' type='table' />
+            </properties>
+          </object>
+          <object caption='dim_geography' id='dim_geography_DC395C05B26D449EAB2A409C4275B695'>
+            <properties context=''>
+              <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='dim_geography' table='[dim_geography]' type='table' />
+            </properties>
+          </object>
+          <object caption='sales_data' id='sales_data_9C2FA0DEA982439EA0C230F2424082F1'>
+            <properties context=''>
+              <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='sales_data' table='[sales_data]' type='table' />
+            </properties>
+          </object>
+          <object caption='v_customer_segment_analysis' id='v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7'>
+            <properties context=''>
+              <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='v_customer_segment_analysis' table='[v_customer_segment_analysis]' type='table' />
+            </properties>
+          </object>
+          <object caption='v_regional_sales_performance' id='v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623'>
+            <properties context=''>
+              <relation connection='mysql.09g3sdj0wssax31fr99qn0d09q29' name='v_regional_sales_performance' table='[v_regional_sales_performance]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[created_at]' />
+              <expression op='[created_at (dim_geography)]' />
+            </expression>
+            <first-end-point object-id='dim_customer_33603F38C3344FBA96F024C5C4613887' />
+            <second-end-point object-id='dim_geography_DC395C05B26D449EAB2A409C4275B695' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[customer_key]' />
+              <expression op='[sale_id]' />
+            </expression>
+            <first-end-point is-db-set-unique-key='true' object-id='dim_customer_33603F38C3344FBA96F024C5C4613887' unique-key='true' />
+            <second-end-point object-id='sales_data_9C2FA0DEA982439EA0C230F2424082F1' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[customer_segment]' />
+              <expression op='[customer_segment (v_customer_segment_analysis)]' />
+            </expression>
+            <first-end-point object-id='dim_customer_33603F38C3344FBA96F024C5C4613887' />
+            <second-end-point object-id='v_customer_segment_analysis_9088E6C34EB64987BE3013C530B673E7' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[region]' />
+              <expression op='[region (v_regional_sales_performance)]' />
+            </expression>
+            <first-end-point object-id='dim_geography_DC395C05B26D449EAB2A409C4275B695' />
+            <second-end-point object-id='v_regional_sales_performance_C5C8FC628E184DAE9B54841097EDF623' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mankind_matrix_db_prod' name='federated.0y0n4210ty1upk14sihqr1v1uid7' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y0n4210ty1upk14sihqr1v1uid7'>
+            <column-instance column='[product]' derivation='None' name='[none:product:nk]' pivot='key' type='nominal' />
+            <column caption='Product' datatype='string' name='[product]' role='dimension' type='nominal' />
+            <column-instance column='[units_sold]' derivation='Sum' name='[sum:units_sold:qk]' pivot='key' type='quantitative' />
+            <column caption='Units Sold' datatype='real' name='[units_sold]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:product:nk]'>
+            <groupfilter count='5' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([units_sold])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:product:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:product:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0y0n4210ty1upk14sihqr1v1uid7].[sum:units_sold:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:product:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:product:nk]</rows>
+        <cols>[federated.0y0n4210ty1upk14sihqr1v1uid7].[sum:units_sold:qk]</cols>
+      </table>
+      <simple-id uuid='{26ACE200-47D4-4735-99E8-32F9B16D7579}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mankind_matrix_db_prod' name='federated.0y0n4210ty1upk14sihqr1v1uid7' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y0n4210ty1upk14sihqr1v1uid7'>
+            <column-instance column='[product]' derivation='None' name='[none:product:nk]' pivot='key' type='nominal' />
+            <column caption='Product' datatype='string' name='[product]' role='dimension' type='nominal' />
+            <column-instance column='[units_sold]' derivation='Sum' name='[sum:units_sold:qk]' pivot='key' type='quantitative' />
+            <column caption='Units Sold' datatype='real' name='[units_sold]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:product:nk]'>
+            <groupfilter count='5' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([units_sold])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:product:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:product:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0y0n4210ty1upk14sihqr1v1uid7].[sum:units_sold:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:product:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0y0n4210ty1upk14sihqr1v1uid7].[sum:units_sold:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:product:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{9265B8E3-C4AA-48D5-A745-3914FD71853A}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='mankind_matrix_db_prod' name='federated.0y0n4210ty1upk14sihqr1v1uid7' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0y0n4210ty1upk14sihqr1v1uid7'>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+            <column caption='Quantity' datatype='integer' name='[quantity]' role='measure' type='quantitative' />
+            <column-instance column='[quantity]' derivation='Sum' name='[sum:quantity:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0y0n4210ty1upk14sihqr1v1uid7].[none:category:nk]</rows>
+        <cols>[federated.0y0n4210ty1upk14sihqr1v1uid7].[sum:quantity:qk]</cols>
+      </table>
+      <simple-id uuid='{E50176D9-E3AF-4EED-868E-FCDCAF8599D3}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 3'>
+      <style />
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='49000' id='3' name='Sheet 3' w='98400' x='800' y='1000'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='49000' id='5' name='Sheet 4' w='98400' x='800' y='50000'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='22' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone fixed-size='280' h='49000' id='3' is-fixed='true' name='Sheet 3' w='98400' x='800' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49000' id='5' is-fixed='true' name='Sheet 4' w='98400' x='800' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{AE3F386D-1CF8-4F79-A15D-BACCC44C4BEE}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{253BE80D-3096-449E-A2EB-1D25F416260A}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5F047BD6-A671-4789-A992-A43B9E25B9B4}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 3'>
+      <viewpoints>
+        <viewpoint name='Sheet 3' />
+        <viewpoint name='Sheet 4' />
+      </viewpoints>
+      <active id='3' />
+      <simple-id uuid='{D3019C60-F564-41B8-A747-0901D483439A}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2BC31C9C-54E4-4E99-B7DB-4474BD3858DE}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='Dashboard 3' width='384'>
+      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
+      L7zwAvHx8TQ1NfGHP/wBgKefftq/nzfeeIPGxsar1qJv/oGhKwARAf5vSsJnnnmGPXv2UFVV
+      RVhYGJMmTeLpp5/G7XbT0tLCPffc4/+Zp556in//93/ntdde45tvvuHP/uzPuO+++1i/fj0A
+      p0+fxuFw8A//8A+BOiy5CgWAiKESExMpKiqioaGB9vZ2AKxW6yWDsoWGhlJVVUVCQgJ/93d/
+      x/Lly6mrqwOgsbGRp59+mrKyMqKioqivr6e+vp6oqCj/9lpbWy+513/egAED+OEPf6hv/wFy
+      ww4HLSI9ExcXR0dHBxs2bODHP/4xAwcOxGq1kp6e7v9/cnIyI0eOZPXq1aSnp7Nu3TqGDRvG
+      9OnTsVgsHDp0iG3btrFo0SJmzZrFtm3baGtr48EHHyQkJISsrCzq6+s5cuQIkydPvmhMqMrK
+      SgCGDh0aqFNgPI0FJCJiKN0CEhExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMp
+      AEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJA
+      RMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAERE
+      DKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQ
+      CgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUA
+      EBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAR
+      EUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBEx
+      lAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMp
+      AEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBExlAJA
+      RMRQCgAREUMpAEREDKUAEBExlAJARMRQCgAREUMpAEREDKUAEBEx1FUDwOl0snv3bnbu3ElL
+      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
+      jqSkpISZM2ficrn43e9+xw9+8ANCQkKwWq3YbDY8Hg+DBw/mgQce6PUB4g4dOkRxcTFer5fU
+      1FSWL19OXFwcnZ2dVFdXs2nTJkJDQ8nIyGDXrl3MmDGDsrIyVqxYQVpaWq/WJiISKN1qBlpY
+      WMiuXbuIjIzk/vvvp7m5mS+++II77riDGTNm8Mknn9DY2MgTTzxBfn4+d911F2vWrCE9PZ2c
+      nBymTJlCUlIS/fv3p6GhgQEDBnDy5En27t3LzJkzCQsLY9CgQZSWlpKVldUrVwAOhwOLxUJ4
+      eDg+n4/W1laio6OxWCx4vV7cbjcRERH+9X0+H+3t7URFRV33WkREgoH6AYiIGOqGHenMbrf3
+      +T5DQkJ65epERCQQrhgAVVVVfVnHNYuJiQl0CSIiNzTdAhIRMZSGghARMZQCQETEUAoAERFD
+      KQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQC
+      QETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBE
+      RAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETE
+      UAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAyl
+      ABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoA
+      ERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABAR
+      MZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFD
+      KQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQC
+      QETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBERAylABARMZQCQETEUAoAERFDKQBE
+      RAylABARMZQCQETEUAoAERFD/X9hO9BceJ35AgAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='278' name='Sheet 5' width='384'>
+      iVBORw0KGgoAAAANSUhEUgAAAYAAAAEWCAYAAABv+EDhAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAgAElEQVR4nO3de1BU5/0G8GfZxUUQJHK/CQIqKAaCxBAMajWtBiSJqWiJRnNh2rQlbZOZ
+      NJm2sTO2M02mk0tncrGTJjU3I+oYg7kULcolIAOIglxFrrtyv8gSFnBhz+8Pf7vNynIVWOB9
+      Pn/F875nz/cczXn2vO85Z2WSJEkgIiLhWFm6ACIisgwGABGRoBgARESCYgAQEQmKAUBEJCgG
+      ABGRoBgARESCYgAQEQmKAUBEJCgGABGRoBgARESCYgAQEQmKAUBEJCgGABGRoBgARESCYgAQ
+      EQmKAUBEJCgGABGRoBgARESCYgAQEQmKAUBEJCgGABGRoBgARESCYgAQEQmKAUBEJCgGABGR
+      oBgARESCYgAQEQmKAUBEJCgGABGRoBgARESCYgAQEQmKAUBEJCgGABGRoBgARESCYgAQEQmK
+      AUBEJCgGABGRoBgARESCYgAQEQmKAUBEJCgGABGRoBgARESCYgAQEQmKAUBEJCgGABGRoBgA
+      RESCYgAQEQmKAUBEJCgGABGRoBgARESCYgAQEQmKAUBEJCgGABGRoBgARESCYgDQnKbVai1d
+      Ak2Rnp4e9PT0WLoMoTAAiIgExQAgIhIUA4CISFAMACIiQTEAiIgEpbB0AUR36pE/HLV0CURz
+      Eq8AiIgExQAgIhIUA4CISFAMACIiQQkRACqVCvX19ZYug4hoVpkzdwE1NjaipaVlzH4LFizA
+      6tWrTZZ9+OGH6Ovrw6uvvjpd5c1rDQ0NqKmpgZeXF5YvX27pcohoisyZAMjJycHZs2fH7HfX
+      XXfNqhO9JElQq9VYvHgxHBwcLF3OpBQWFuLbb7/Fpk2bGABE88icCQCDuLg4uLq6jtiuVCpn
+      sJqx1dfX429/+xu2b9+OuLg4S5czKW5ubggJCYGfn5+lSyGiKTTnAmDVqlXw9/e3dBlCuf/+
+      +3H//fdbugwimmJCTAJPhCRJli5hwuZizURkeXPuCmA6VFVV4dy5c6itrYVGo4G3tzeCgoIQ
+      FxcHa2trs+totVpkZGSgvr4ezc3NcHBwgI+PD9avXw9PT09cvHgRFRUVxh+4uHLlCjQajcln
+      hIeHIzg4GABQV1eH7OxsREdHY+nSpQCAyspK5ObmoqurC1u3bjX2BQC9Xo/U1FSUlZWhoaEB
+      VlZW8PX1xZo1a7B582bIZLJhNZ8+fRoymQzbt29HaWkpLl++bKzf0dERYWFh2L59OxYsWGCy
+      XkNDA7KyshAZGYmAgACzx6O0tBTFxcVoaGiATqeDs7MzwsLCsHbtWpNj2NnZiTNnzkCtVuPG
+      jRuws7ODk5MTwsPDERYWBoWC/ySJZorw/7elpaXhxIkTUCgUCAwMRFBQEGpqapCamorKykok
+      JSXB3t7eZJ2rV6/iww8/RFdXFxQKBdzc3KBSqVBZWYn//ve/+Mc//oHq6mpkZmYa16mvrx92
+      K6qHh4fxpN7S0oLMzEwEBQXBx8cHR44cMVk/KirK+N8ajQaHDh1CdXU1bGxssGzZMgwNDaGm
+      pgbl5eUoLS1FYmIibG1tTbaXl5eHvr4+VFRUoKqqCgDg5OQEFxcXqNVqpKamoqenB/v37zdZ
+      r729HZmZmfDz8xsWADqdDsnJycjKygIAODo6QqlUoqioCJcuXYJKpUJ8fDyAW7fjvvbaa9Dp
+      dLCysoKnpyd6enpQX1+PixcvIjQ0FL/61a/G/5dHRHdE6ABQqVQ4fvw4nJyckJSUBA8PDwC3
+      hlSSk5Nx/vx5fPXVV0hISDCuo9Fo8O6772JgYABxcXHYtm2b8Vvr1atXcfbsWcjlcsTHxyM+
+      Ph51dXV49dVXERsbO2wS2Ny3dEmS8PHHHyMnJwfu7u546KGHsHz5cixZssTY59ixY6iurkZ4
+      eDiefPJJ48R3b28v3n//fZSWliIlJQU/+9nPhn1+T08PhoaG8OijjyIqKgqLFy8GADQ3N+Mv
+      f/kLcnNzsWfPnnF/Ez99+jSysrLg5eWFp59+Gt7e3gBuXSGdP3/eJIROnDiBwcFBJCQkIDIy
+      EjY2Nsaa0tLS0N7ePq5tEtHUmHMBkJaWhvz8/BHbly9fjvDw8HF91qlTpyBJEhITE40nf+DW
+      iXn37t2oqKhAdnY2YmNjjbdwfvHFF+jr60N8fDwefPBBk89bsWIFVqxYYbLMcJKXyWRmT/jm
+      9q+mpgZhYWF45plnzA7HFBQUwMfHBz//+c9NPtPOzg7PPfccXnnlFWRmZuLBBx+Es7OzyfpL
+      lizBn//8Z+PJ18Dd3R133303CgsL0dHRATc3tzFrbW1tRVpaGhwdHfHSSy+Z3IFla2uL2NhY
+      k/4qlQoeHh7YtGmTyXJ7e3s8+uijY26PiKbWnAuAgoKCUdt7e3vHFQB6vR5lZWUICAjAsmXL
+      hrXLZDJER0fj2LFjuHbtGsLDwyFJEi5evAhnZ2f86Ec/mvQ+jKampgb33XcfnnrqKbOBceXK
+      FUiShJiYGLPtcrkcW7duxZEjR1BaWoqNGzeatCuVymEnfwMXFxcAt47NeFy+fBmDg4N4+OGH
+      x3X7rZ2dHTo6OtDa2jrqrbxENDPmXAD8+te/Nk6SmnP7N+aRtLe3Q6/Xw9fXd8Q+Xl5eAICO
+      jg4AtyYwBwYGcM8990Aul0+g6vELDg7G/v37R7xaMDwNPdqtsIZx+vE8OX0nmpqaAAArV64c
+      V//7778fX375JQ4ePIioqCiEhIRg5cqVs+7ZDSJRzLkAWLRoERwdHe/4cwwn9ZycnBGvKgzf
+      hDs7OwHcGvIAMK3fXqOjo0cNl/b2digUCuPYvTlOTk4AgK6urimv74daWlogl8uN2xvLtm3b
+      oFQq8c033yAjIwMZGRlQKBRYsWIFNm3ahNDQ0Gmtl4hMzbkAmCqGyUkXF5cxn3A1DBEZ7gb6
+      /vvvp7W20djZ2WFwcBADAwMjDuX09vYCABYuXDittTg4OGBoaAh9fX3D7jgyx8rKClu2bMHm
+      zZtRW1uL0tJSlJeXo7y8HGVlZdiwYQP27NkzrTUT0f8IGwCGyVE3Nzfs3bt3XOu4ublBJpMZ
+      hz4mYqoe1jJcfbS0tIw4fGUY+pnucXZ3d3cAt4aCRno+wByZTAZ/f3/4+/sjLi4OjY2NePfd
+      d5GZmYlNmzYZh96IaHoJ+ySwnZ0dHBwcUFJSYnxYayzW1tbw8vJCRUUFVCrVuNYxjG/f/hDY
+      ZBnmPzIyMkbsk56eDgDw8fGZkm2OxHDllJqaekef4+npia1btwLApMKViCZH2AAAbo1J9/f3
+      4/Dhw9BqtcPaNRoNjh49iuzsbOOyHTt2QJIkfPTRR8a5AQNJklBaWmpyF42zszNkMhnKysqg
+      0+nuuOaIiAi4urriwoULKCkpGdael5eH4uJi+Pn5DXst9lQLDQ2Fv78/ioqKcO7cuWHt3d3d
+      xoffbty4gX//+9/GeZTb1dbWAsCw21aJaPrMuSGgkydPjjrevGjRIuzbt29cn7Vx40bjifTg
+      wYO499574e7ujp6eHqjVahQXF2NgYMBkiCgkJARRUVHIycnBX/7yF6xbtw5eXl64ceMGioqK
+      oFar8frrr2PRokUAbl01REREID8/H6+88gruueceLF26FNevX0dgYCDCwsImtP9yuRy7du3C
+      e++9h7fffhsbN25EUFAQhoaGUFpaipycHCxYsAC7du2a0OdOhkwmw+OPP44333wTycnJuHTp
+      ElatWgWlUgmVSoX8/HysX78evr6+GBoaQm5uLvLy8hAREQF/f384OztDrVajvLwclZWV8PX1
+      HfUOLyKaWnMmAAx3xhheYTASc98g5XK52TtrFAoFXn75ZaSkpCA9PR1nzpwxthnGqWNiYhAS
+      EmKy3v79+xEQEIBTp04Zh1uAW8M9GzZsGDY5u3v3bgwMDKC4uNjkm7K5h63Gc3vpmjVr8OKL
+      L+L9999Henq6SQ3u7u74xS9+AU9PT7Prjvb5VlZWZvsY/mxuXR8fHxw4cACffPIJysrKcPXq
+      VWPb0qVLjXf2ODk54Te/+Q1SU1ORl5eHvLw8k88JDQ3Fnj17jDUQ0fSTSXyVJM1hWq0WCX9N
+      sXQZRHMSv24REQmKAUBEJCgGABGRoBgARESC4iQwzWlarXZcr6Gg2c/wQObtP8BE04dXAERE
+      gmIAEBEJigFARCQoBgARkaAYAEREgmIAEBEJigFARCQoBgARkaAYAEREgpozvwdANJJH/nDU
+      0iUQzUm8AiAiEhQDgIhIUAwAIiJBMQCIiATFACAiEpRwdwHp9XoUFRWN2c/NzQ2enp4zUNGd
+      kSQJ3333HYaGhrB+/XpYW1tbuiQimiOECwCdTodDhw6N2e8nP/kJfvrTn85ARXdGr9fj008/
+      BQBEREQMC4Du7m5oNBr4+PhYojwimsWECwADDw8PxMTEjNo+F8hkMoSEhEAul0OpVA5r//jj
+      j1FSUoJDhw5BJpNZoEIimq2EDQAHBwesW7fO0mXcMSsrKzz33HOWLoOI5iBOApPF8OeoiSxL
+      2CuAifr888/h5eWFDRs2mG3PyspCQ0MDdu/eDYXif4f19OnTkMlk2L59O4BbP2Kenp6O+vp6
+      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
+      6wAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
